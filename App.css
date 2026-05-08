@@ -1,0 +1,159 @@
+/* RESET TAMBAHAN */
+* {
+  box-sizing: border-box;
+}
+
+/* BODY DEFAULT */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* APP WRAPPER */
+.app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* LINK */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* BUTTON */
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+}
+
+/* IMAGE */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* SMOOTH PAGE TRANSITION */
+div[style*="margin-top"] {
+  animation: pageIn 0.4s ease-out;
+}
+
+@keyframes pageIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============ FOOTER ============ */
+.footer {
+  position: relative;
+  margin-top: 0;
+  background: #fde7ec;
+  color: #5a2a36;
+  font-family: "Poppins", system-ui, sans-serif;
+  overflow: hidden;
+}
+
+.footer-wave {
+  display: block;
+  width: 100%;
+  height: 50px;
+  margin-bottom: -1px;
+}
+
+.footer-wave path {
+  fill: #fde7ec;
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 24px 20px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 40px;
+  align-items: center;
+}
+
+.footer-image img {
+  width: 320px;
+  height: auto;
+  mix-blend-mode: multiply;
+  user-select: none;
+  pointer-events: none;
+  margin-bottom: -10px;
+  margin-left: -110px;
+}
+
+.footer-left h2 {
+  font-family: "Pacifico", "Brush Script MT", cursive;
+  font-size: 2.8rem;
+  color: #ec4d7a;
+  margin: 0 0 10px;
+  font-weight: 400;
+}
+
+.footer-left p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 320px;
+}
+
+.footer-menu {
+  border-left: 1px solid #f3c2cf;
+  padding-left: 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-menu h3 {
+  color: #ec4d7a;
+  margin: 0 0 10px;
+  font-size: 1.1rem;
+}
+
+.footer-menu a {
+  color: #5a2a36;
+  text-decoration: none;
+  margin: 4px 0;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.footer-menu a:hover {
+  color: #ec4d7a;
+}
+
+.footer-divider {
+  height: 1px;
+  background: #f3c2cf;
+  margin: 0 24px;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 0.9rem;
+  padding: 16px;
+  color: #5a2a36;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 20px;
+  }
+  .footer-image img { margin: 0 auto; }
+  .footer-menu {
+    border-left: none;
+    padding-left: 0;
+    align-items: center;
+  }
+}

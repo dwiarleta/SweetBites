@@ -1,0 +1,272 @@
+/* NAVBAR */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 70px;
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+
+  z-index: 999;
+  box-sizing: border-box;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* LOGO */
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: -0.5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05) rotate(-2deg);
+}
+
+/* EMOJI tetap berwarna asli */
+.logo-emoji {
+  font-size: 30px;
+  filter: drop-shadow(0 2px 6px rgba(255, 107, 107, 0.35));
+  display: inline-block;
+}
+
+/* TEKS dengan gradient premium */
+.logo-text {
+  background: linear-gradient(135deg, #FF4D6D 0%, #FF8FA3 50%, #FFC1CC 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+
+  text-shadow: 0 2px 10px rgba(255, 77, 109, 0.25);
+  transition: all 0.3s ease;
+}
+
+/* hover effect */
+.logo:hover .logo-text {
+  filter: brightness(1.1);
+}
+
+/* MENU */
+.navbar ul {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  list-style: none;
+  margin: 0;
+  padding: 8px 14px;
+  background: rgba(255, 255, 255, 0.4);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+  box-shadow:
+    0 4px 20px rgba(255, 143, 177, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+}
+
+/* LINK */
+.navbar ul li {
+  position: relative;
+  border-radius: 999px;
+  transition: all 0.3s ease;
+}
+
+.navbar ul li a {
+  display: block;
+  text-decoration: none;
+  color: #2d3748;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 999px;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+
+/* HOVER */
+.navbar ul li a:hover {
+  color: #ff6b6b;
+  transform: translateY(-1px);
+}
+
+/* ACTIVE — gradient pill */
+.navbar ul li.active a {
+  color: #fff;
+  background: linear-gradient(135deg, #ff6b6b 0%, #ff8fb1 100%);
+  box-shadow:
+    0 6px 18px rgba(255, 107, 107, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+  border: none;
+  background: linear-gradient(135deg, #ff8fb1 0%, #ff6b6b 100%);
+  color: white;
+  padding: 13px 32px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.3px;
+  position: relative;
+  overflow: hidden;
+  box-shadow:
+    0 8px 22px rgba(255, 107, 107, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* shine sweep */
+.login-btn::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255, 255, 255, 0.45),
+    transparent
+  );
+  transition: left 0.6s ease;
+}
+
+.login-btn:hover {
+  background: linear-gradient(135deg, #ff6b6b 0%, #ff5a8a 100%);
+  transform: translateY(-3px) scale(1.03);
+  box-shadow:
+    0 14px 32px rgba(255, 107, 107, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+}
+
+.login-btn:hover::before {
+  left: 100%;
+}
+
+.login-btn:active {
+  transform: translateY(-1px) scale(1);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 14px 20px;
+  }
+
+  .navbar ul {
+    gap: 4px;
+    padding: 6px 8px;
+  }
+
+  .navbar ul li a {
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+
+  .logo {
+    font-size: 22px;
+  }
+
+  .logo-emoji {
+    font-size: 24px;
+  }
+
+  .login-btn {
+    padding: 10px 20px;
+    font-size: 13px;
+  }
+}
+
+/* NAVBAR SAAT SCROLL */
+.navbar.scrolled {
+  padding: 14px 70px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(24px) saturate(200%);
+  -webkit-backdrop-filter: blur(24px) saturate(200%);
+  box-shadow:
+    0 10px 40px rgba(255, 143, 177, 0.12),
+    0 1px 0 rgba(255, 255, 255, 0.8) inset;
+  border-bottom: 1px solid rgba(255, 143, 177, 0.15);
+}
+
+@media (max-width: 768px) {
+  .navbar.scrolled {
+    padding: 10px 20px;
+  }
+}
+
+/* DROPDOWN WRAPPER */
+.dropdown {
+  position: relative;
+  cursor: pointer;
+}
+
+/* MENU */
+.dropdown-menu {
+  position: absolute;
+  top: 40px;
+  left: 0;
+
+  width: 200px;
+  padding: 15px;
+
+  border-radius: 20px;
+
+  /* 🔥 EFEK TRANSPARAN + BLUR */
+  background: rgba(200, 180, 220, 0.6);
+  backdrop-filter: blur(15px);
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+/* ITEM */
+.dropdown-menu a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  padding: 5px 10px;
+  border-radius: 10px;
+  transition: 0.2s;
+}
+
+/* HOVER */
+.dropdown-menu a:hover {
+  background: rgba(255,255,255,0.5);
+}
+
+/* ANIMASI */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
