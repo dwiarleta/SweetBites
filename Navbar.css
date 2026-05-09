@@ -220,6 +220,26 @@
   cursor: pointer;
 }
 
+/* Span Kategori — samakan dengan style li a */
+.dropdown > span {
+  display: block;
+  text-decoration: none;
+  color: #2d3748;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 999px;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+  user-select: none;
+}
+
+.dropdown > span:hover {
+  color: #ff6b6b;
+  transform: translateY(-1px);
+}
+
 /* MENU */
 .dropdown-menu {
   position: absolute;
