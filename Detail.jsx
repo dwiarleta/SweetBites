@@ -472,7 +472,7 @@ function Detail() {
     "pound-cake": {
       title: "Orange Pound Cake",
       time: "9 min",
-      level: "sedang",
+      level: "Sedang",
       category: "Cake",
       bahan: [
         "180 Gr mentega tawar",
@@ -492,7 +492,7 @@ function Detail() {
       video: "https://www.youtube.com/embed/AsWvpHp8V5U"
     },
     "vanilla-milkshake": {
-      title: "Vanilla Milkshake", time: "2 min", level: "sedang", category: "Drink",
+      title: "Vanilla Milkshake", time: "2 min", level: "Mudah", category: "Drink",
       bahan: [
         "120 ml susu full cream",
         "2 cup es krim vanilla",
@@ -501,7 +501,7 @@ function Detail() {
       video: "https://www.youtube.com/embed/K-v-ZA6Et4E"
     },
     "chocolate-milkshake": {
-      title: "Chocolate Milkshake", time: "2 min", level: "sedang", category: "Drink",
+      title: "Chocolate Milkshake", time: "2 min", level: "Mudah", category: "Drink",
       bahan: [
         "100 ml susu",
         "Es krim coklat",
@@ -512,7 +512,7 @@ function Detail() {
       video: "https://www.youtube.com/embed/Xo3QYXgADkc"
     },
     "strawberry-milkshake": {
-      title: "Strawberry Milkshake", time: "2 min", level: "sedang", category: "Drink",
+      title: "Strawberry Milkshake", time: "2 min", level: "Mudah", category: "Drink",
       bahan: [
         "A. Selai Stroberi :",
         "Buah Strawberry sesuai kebutuhan",
@@ -529,7 +529,7 @@ function Detail() {
       video: "https://www.youtube.com/embed/hwaKBtMqcAs"
     },
     "oreo-milkshake": {
-      title: "Oreo Milkshake", time: "5 min", level: "sedang", category: "Drink",
+      title: "Oreo Milkshake", time: "5 min", level: "Mudah", category: "Drink",
       bahan: [
         "5 keping biskuit Oreo",
         "secukupnya es batu",
@@ -540,7 +540,7 @@ function Detail() {
       video: "https://www.youtube.com/embed/topqjvaukDQ"
     },
     "banana-milkshake": {
-      title: "Banana Milkshake", time: "2 min", level: "sedang", category: "Drink",
+      title: "Banana Milkshake", time: "2 min", level: "Mudah", category: "Drink",
       bahan: [
         "200 gr pisang",
         "Susu full cream",
@@ -551,7 +551,7 @@ function Detail() {
       video: "https://www.youtube.com/embed/sE__8Sj2c94"
     },
     "affogato": {
-      title: "Affogato", time: "2 min", level: "sedang", category: "Drink",
+      title: "Affogato", time: "2 min", level: "Mudah", category: "Drink",
       bahan: [
         "2 sendok Es Krim Vanila",
         "1 Shot Espresso atau Kopi Seduh Kental 30ml",
@@ -560,7 +560,7 @@ function Detail() {
       video: "https://www.youtube.com/embed/m7WtezHUmEc"
     },
     "mocha-milkshake": {
-      title: "Mocha Milkshake", time: "3 min", level: "sedang", category: "Drink",
+      title: "Mocha Milkshake", time: "3 min", level: "Sedang", category: "Drink",
       bahan: [
         "Instant coffee 11/2 teaspoon",
         "Milk 1/2 cup",
@@ -572,7 +572,7 @@ function Detail() {
       video: "https://www.youtube.com/embed/j9fKwemUfBk"
     },
     "iced-mocha-latte": {
-      title: "Iced Mocha Latte", time: "4 min", level: "sedang", category: "Drink",
+      title: "Iced Mocha Latte", time: "4 min", level: "Sedang", category: "Drink",
       bahan: [
         "10 gram coklat powder",
         "Es cube",
@@ -583,7 +583,7 @@ function Detail() {
       video: "https://www.youtube.com/embed/P2_2oOApvdI"
     },
     "caramel-frappe": {
-      title: "Caramel Frappe", time: "5 min", level: "sedang", category: "Drink",
+      title: "Caramel Frappe", time: "5 min", level: "Sedang", category: "Drink",
       bahan: [
         "2 Shot kopi",
         "2 Gelas es",
@@ -594,7 +594,7 @@ function Detail() {
       video: "https://www.youtube.com/embed/ol_1FDz-y2g"
     },
     "ice-cream-coffee": {
-      title: "Ice Cream Coffee", time: "4 min", level: "sedang", category: "Ice",
+      title: "Ice Cream Coffee", time: "4 min", level: "Sedang", category: "Ice",
       bahan: [
         "200 ml whip cream",
         "2 butir telur",
@@ -604,7 +604,7 @@ function Detail() {
       video: "https://www.youtube.com/embed/hGs6yAfgevE"
     },
     "hot-chocolate-creamy": {
-      title: "Hot Chocolate Creamy", time: "5 min", level: "sedang", category: "Drink",
+      title: "Hot Chocolate Creamy", time: "5 min", level: "Sedang", category: "Drink",
       bahan: [
         "80g Coklat hitam",
         "300ml susu",
@@ -618,7 +618,7 @@ function Detail() {
       video: "https://www.youtube.com/embed/-sCoBX841mE"
     },
     "chocolate-smoothie": {
-      title: "Coklat Crunch Smoothies", time: "2 min", level: "sedang", category: "Drink",
+      title: "Coklat Crunch Smoothies", time: "2 min", level: "Mudah", category: "Drink",
       bahan: [
         "Bahan whipe Cream :",
         "1 sdt SP",
@@ -638,7 +638,7 @@ function Detail() {
       video: "https://www.youtube.com/embed/pla2cO10_hA"
     },
     "nutella-milk": {
-      title: "Nutella Oat Milk Latte", time: "2 min", level: "sedang", category: "Drink",
+      title: "Nutella Oat Milk Latte", time: "2 min", level: "Mudah", category: "Drink",
       bahan: [
         "30 - 50 ml susu cair UHT",
         "2 sdm Nutella",
@@ -648,7 +648,7 @@ function Detail() {
       video: "https://www.youtube.com/embed/bAkmw4oTGRw"
     },
     "choco-banana-smoothie": {
-      title: "Chocolate Banana Smoothie", time: "7 min", level: "sedang", category: "Drink",
+      title: "Chocolate Banana Smoothie", time: "7 min", level: "Sedang", category: "Drink",
       bahan: [
         "Banana - 3 nos",
         "Dark Chocolate Piece - ½ Cup",
@@ -660,7 +660,7 @@ function Detail() {
       video: "https://www.youtube.com/embed/eILdqoJrc8o"
     },
     "mango-smoothie": {
-      title: "Mango Smoothie Dessert", time: "5 min", level: "sedang", category: "Drink",
+      title: "Mango Smoothie Dessert", time: "5 min", level: "Sedang", category: "Drink",
       bahan: [
         "Whipcream :",
         "2 sachet susu dancow",
