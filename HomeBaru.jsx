@@ -53,8 +53,10 @@ function Home() {
               name: item.title || item.name,
               img: item.image || item.img || (matched ? matched.img : "/placeholder.svg"),
               category: item.category || (matched ? matched.category : ""),
-              time: item.time || (matched ? matched.time : "10 min"),
-              level: item.level || (matched ? matched.level : "Mudah"),
+              // Kalau ada padanan di dessertsData, selalu pakai time & level dari sana
+              // karena dessertsData adalah sumber yang sudah diupdate
+              time: matched ? matched.time : (item.time || "10 min"),
+              level: matched ? matched.level : (item.level || "Mudah"),
             };
           });
 
